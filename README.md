@@ -1,7 +1,7 @@
 <h1 align="center">Hi , I'm Rohit Sakhalkar</h1>
 
 <h3 align="center">
-Python Developer • Aspiring Automation Engineer • Software Engineering Student
+Python Developer • Aspiring Automation Engineer • Software Engineering • Open Source contributions
 </h3>
 
 <p align="center">
