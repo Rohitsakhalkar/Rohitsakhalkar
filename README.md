@@ -12,11 +12,11 @@ I enjoy building software from scratch, solving problems with Python, and learni
 
 ## About Me
 
-- BCA Student
+- BCA Graduate 
 - Focused on Python and Software Engineering
 - Learning Automation, Backend Development & System Design
-- Interested in Testing, Clean Code, and Developer Tools
-- Currently exploring Git, Linux, SQL, FastAPI, Playwright, and AI
+- Interested in exploring new techs
+- Currently exploring SQL, FastAPI, and AI
 
 ---
 
