@@ -58,6 +58,7 @@ I enjoy building software from scratch, solving problems with Python, and learni
 ## Featured Projects
 - Get It Done 
 - Data Structures Package (Python)
+- Forge 
 - LearnAble (Accessible Learning Platform)
 
 ---
