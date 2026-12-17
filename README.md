@@ -30,5 +30,5 @@ I build software, solve engineering problems, and contribute to open-source proj
 <div align="center">
 <a href="https://www.linkedin.com/in/rohitsakhalkar9347/">LinkedIn</a>
 </div>
----
+<hr>
 <h2 align="center"><i>Built by Sakhalkar, in search of meaning.</i></h2>
