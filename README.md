@@ -9,9 +9,9 @@ I build software, solve engineering problems, and contribute to open-source proj
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,c,cs,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,js,c,html,css" />
   <br />
-  <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,firebase,sqlite,git,github,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,sqlite,git,github,linux,vscode" />
 </p>
 
 ---
@@ -28,7 +28,7 @@ I build software, solve engineering problems, and contribute to open-source proj
 ### GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Rohitsakhalkar&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" width="100%" />
+  <img src="https://gitshine.com/trophy?username=Rohitsakhalkar&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" width="100%" />
 </p>
 <hr>
 
