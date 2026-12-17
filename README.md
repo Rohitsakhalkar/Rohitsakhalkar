@@ -27,8 +27,8 @@ I build software, solve engineering problems, and contribute to open-source proj
 </p>
 
 ### Connect
-
-[Portfolio](https://rohit-sakhalkar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rohitsakhalkar9347/)
-
+<div align="center">
+<a src="https://www.linkedin.com/in/rohitsakhalkar9347/">LinkedIn</a>
+</div>
 ---
 <p align="center"><i>Built by Sakhalkar, in search of meaning.</i></p>
