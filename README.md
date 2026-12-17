@@ -25,26 +25,11 @@ I build software, solve engineering problems, and contribute to open-source proj
 
 ---
 
-### Open Source Contributions
+### GitHub Achievements
 
 <p align="center">
-  Contributing to open-source projects through bug fixes,
-  improvements, and collaborative development.
+  <img src="https://github-profile-trophy.vercel.app/?username=Rohitsakhalkar&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" width="100%" />
 </p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohitsakhalkar&theme=github_dark" width="100%" />
-</p>
-
-<hr>
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rohitsakhalkar&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohitsakhalkar&theme=github-dark-blue&hide_border=true" height="165" />
-</p>
-
 <hr>
 
 ### Connect
