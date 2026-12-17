@@ -33,7 +33,7 @@ I build software, solve engineering problems, and contribute to open-source proj
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohitsakhalkar&theme=github-compact&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohitsakhalkar&theme=github&hide_border=true" width="100%" />
 </p>
 
 <hr>
